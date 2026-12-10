@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<title>Popular Demand Studios — Pitch V1 · UTEC Ventures</title>
+<style>
+  :root {
+    --verde: #17423b;
+    --verde-oscuro: #0f302b;
+    --crema: #f5efe2;
+    --rosa: #e85d75;
+    --amarillo: #f2b234;
+    --azul: #2e6f8e;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #222; font-family: 'Trebuchet MS', 'Segoe UI', sans-serif; color: var(--crema); }
+  .slide {
+    width: 1280px; height: 720px;
+    background: var(--verde);
+    margin: 24px auto;
+    padding: 64px 80px;
+    position: relative;
+    overflow: hidden;
+    display: flex; flex-direction: column; justify-content: center;
+    page-break-after: always;
+  }
+  .slide::before {
+    content: ""; position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(245,239,226,.045) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(245,239,226,.045) 1px, transparent 1px);
+    background-size: 80px 80px;
+    pointer-events: none;
+  }
+  h1 { font-family: 'Arial Black', 'Trebuchet MS', sans-serif; font-size: 64px; line-height: 1.05; letter-spacing: 1px; text-transform: uppercase; }
+  h2 { font-family: 'Arial Black', 'Trebuchet MS', sans-serif; font-size: 42px; text-transform: uppercase; margin-bottom: 28px; color: var(--amarillo); }
+  p, li { font-size: 24px; line-height: 1.45; }
+  ul { padding-left: 28px; }
+  li { margin-bottom: 14px; }
+  .acento { color: var(--rosa); }
+  .amarillo { color: var(--amarillo); }
+  .grande { font-size: 30px; }
+  .num { position: absolute; bottom: 24px; right: 36px; font-size: 16px; opacity: .55; }
+  .marca { position: absolute; top: 28px; left: 80px; font-size: 15px; letter-spacing: 3px; text-transform: uppercase; opacity: .6; }
+  .fila { display: flex; gap: 48px; align-items: center; }
+  .col { flex: 1; }
+  .carta { width: 240px; border-radius: 12px; box-shadow: 0 12px 32px rgba(0,0,0,.5); }
+  .carta-chica { width: 180px; border-radius: 10px; box-shadow: 0 10px 26px rgba(0,0,0,.5); }
+  .cartas-fila { display: flex; gap: 20px; justify-content: center; }
+  .pendiente {
+    border: 3px dashed var(--amarillo); border-radius: 12px;
+    padding: 28px 32px; color: var(--amarillo); font-size: 22px;
+    background: rgba(242,178,52,.08);
+  }
+  .tag { display: inline-block; background: var(--rosa); color: var(--verde-oscuro); font-weight: bold; font-size: 18px; padding: 6px 16px; border-radius: 20px; margin-bottom: 18px; text-transform: uppercase; letter-spacing: 1px; }
+  .stat { text-align: center; }
+  .stat .cifra { font-family: 'Arial Black', sans-serif; font-size: 56px; color: var(--amarillo); }
+  .stat .etq { font-size: 19px; opacity: .85; margin-top: 6px; }
+  .stats-fila { display: flex; gap: 40px; justify-content: space-around; margin-top: 20px; }
+  .fuentes { font-size: 14px; opacity: .55; margin-top: 14px; }
+  .compacto { padding-top: 70px; padding-bottom: 56px; }
+  .compacto h2 { font-size: 38px; margin-bottom: 18px; }
+  .compacto p, .compacto li { font-size: 21px; }
+  .compacto p.grande { font-size: 25px; }
+  .compacto li { margin-bottom: 8px; }
+  .equipo li { font-size: 21px; margin-bottom: 10px; }
+  .ip { position: absolute; bottom: 24px; left: 80px; font-size: 13px; opacity: .55; }
+  @media print {
+    body { background: none; }
+    .slide { margin: 0; box-shadow: none; }
+    @page { size: 1280px 720px; margin: 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- 1. PORTADA -->
+<section class="slide">
+  <div class="fila">
+    <div class="col">
+      <div class="tag">UTEC Ventures · V1 Founder Track</div>
+      <h1>Popular<br>Demand<br>Studios</h1>
+      <p class="grande" style="margin-top:24px;">Cute n Creepy Critters</p>
+      <p style="margin-top:16px; opacity:.9;">Juego de cartas expandible (ECG) de mecánicas propias para la comunidad de los TCG: el mismo tipo de juego, <span class="amarillo">sin sobres aleatorios</span>, en versiones física y digital conectadas, con una IA que <span class="amarillo">enseña a jugar</span>.</p>
+    </div>
+    <img class="carta" src="assets/penscout.jpg" alt="Penscout — Cute n Creepy Critters">
+  </div>
+  <div class="ip">© Propiedad intelectual de Diego Antonio Rosario Palomino — no compartir sin su permiso explícito.</div>
+  <div class="num">1 / 10</div>
+</section>
+
+<!-- 2. PROBLEMA -->
+<section class="slide compacto">
+  <div class="marca">Popular Demand Studios</div>
+  <h2>El problema: un piso de entrada alto</h2>
+  <p class="grande" style="margin-bottom:16px;">Los TCG (Yu-Gi-Oh!, Magic, Pokémon: se compran sobres de cartas aleatorias) exigen para ser rentables: <span class="amarillo">producción y volumen de ventas altos, masa crítica de usuarios y engagement constante</span>.</p>
+  <ul>
+    <li><span class="acento">Tiendas:</span> compran volumen alto que puede no rotar (stock muerto) — o, con demanda, el producto se escaplea y expulsa a los nuevos.</li>
+    <li><span class="acento">Jugadores:</span> sobres aleatorios (entrada cara, especulación); sin masa crítica local no hay oponentes ni mercado secundario → abandono.</li>
+    <li><span class="acento">Desarrolladores:</span> competencia bitter por usuarios que solo ganan los gigantes; balancear exige simular miles de partidas, inaccesible para equipos pequeños.</li>
+  </ul>
+  <p style="margin-top:14px; opacity:.9;">No es urgente, pero es <b>lento y debilitante</b>: bajo la masa crítica, una comunidad entra en espiral — menos oponentes → abandono → tiendas dejan de pedir.</p>
+  <p style="margin-top:10px; opacity:.9;">Y casi ningún juego <span class="amarillo">conecta físico y digital</span>: no se puede probar en digital y luego comprar el físico. Cuando existe versión digital, su IA es rígida: no explica ni enseña.</p>
+  <div class="ip">© Propiedad intelectual de Diego Antonio Rosario Palomino — no compartir sin su permiso explícito.</div>
+  <div class="num">2 / 10</div>
+</section>
+
+<!-- 3. SOLUCIÓN / POR QUÉ ECG -->
+<section class="slide">
+  <div class="marca">Popular Demand Studios</div>
+  <h2>Nuestra apuesta: el modelo ECG</h2>
+  <p class="grande">Un <span class="amarillo">juego de cartas expandible</span>: contenido fijo y conocido, sin sobres aleatorios — <span class="amarillo">elimina el piso de entrada</span>.</p>
+  <ul style="margin-top:22px;">
+    <li>Todos acceden a las mismas cartas → <span class="amarillo">menos producción y volumen de ventas necesario</span>.</li>
+    <li>Partidas más equilibradas y predecibles → comunidad centrada en <span class="amarillo">jugar, no especular</span>.</li>
+    <li>La IA hace el juego <span class="amarillo">accesible</span>: enseña las reglas, practica contigo y explica sus jugadas.</li>
+  </ul>
+  <div class="ip">© Propiedad intelectual de Diego Antonio Rosario Palomino — no compartir sin su permiso explícito.</div>
+  <div class="num">3 / 10</div>
+</section>
+
+<!-- 4. PRODUCTO FÍSICO -->
+<section class="slide">
+  <div class="marca">Popular Demand Studios</div>
+  <div class="fila">
+    <div class="col">
+      <h2>Producto — físico</h2>
+      <ul>
+        <li>Fase de <span class="amarillo">prueba avanzada</span>: mayoría del set base completado.</li>
+        <li>Sesiones de <span class="amarillo">playtest realizadas</span> con jugadores reales.</li>
+        <li>Arte y universo propios: mecánicas originales, narrativa y personajes con identidad.</li>
+      </ul>
+    </div>
+    <div class="cartas-fila">
+      <img class="carta-chica" src="assets/essence_priestess.jpg" alt="Essence Priestess">
+      <img class="carta-chica" src="assets/courtyard_grounds.jpg" alt="Courtyard Grounds">
+    </div>
+  </div>
+  <div class="ip">© Propiedad intelectual de Diego Antonio Rosario Palomino — no compartir sin su permiso explícito.</div>
+  <div class="num">4 / 10</div>
+</section>
+
+<!-- 5. PRODUCTO DIGITAL + IA -->
+<section class="slide">
+  <div class="marca">Popular Demand Studios</div>
+  <h2>Producto — digital + IA</h2>
+  <ul>
+    <li>Versión digital (escritorio y móvil) en desarrollo por nuestro fundador técnico: dos personas juegan conectadas.</li>
+    <li><span class="amarillo">Físico y digital se potencian</span>: pruebas el juego en digital y compras el físico; el retail promociona la versión digital.</li>
+    <li><span class="amarillo">Simulador del juego</span> en desarrollo: base para balancear las reglas y entrenar la IA — lo que la industria no ofrece a equipos pequeños.</li>
+    <li>Más adelante: <span class="amarillo">oponente LLM</span> que juega, aprende y enseña, con investigación propia en RL fine-tuning.</li>
+  </ul>
+  <div class="ip">© Propiedad intelectual de Diego Antonio Rosario Palomino — no compartir sin su permiso explícito.</div>
+  <div class="num">5 / 10</div>
+</section>
+
+<!-- 6. USUARIO Y MERCADO -->
+<section class="slide">
+  <div class="marca">Popular Demand Studios</div>
+  <h2>Usuario y mercado</h2>
+  <p>Jugadores de juegos de cartas (Yu-Gi-Oh!, Magic, Pokémon) que quieren <span class="amarillo">jugar más y mejorar</span>; nuevos jugadores que hoy abandonan por falta de guía y oponente.</p>
+  <div class="stats-fila">
+    <div class="stat"><div class="cifra">$7.8B</div><div class="etq">mercado global de juegos de cartas<br>2025 → $11.8B en 2030</div></div>
+    <div class="stat"><div class="cifra">10.2B</div><div class="etq">cartas Pokémon producidas<br>solo en el año fiscal 2024/25</div></div>
+    <div class="stat"><div class="cifra">$8.7M</div><div class="etq">recaudó Exploding Kittens en Kickstarter<br>(219 mil backers, juego indie)</div></div>
+  </div>
+  <p style="margin-top:26px;" class="grande">Los gigantes validan la demanda. Los formatos expandibles (ECG) existen desde 2008 pero siguen siendo un <span class="amarillo">nicho poco explorado</span>: capturan la misma afición <span class="amarillo">sin necesitar masa crítica</span> — la posición ideal para un estudio independiente.</p>
+  <p class="fuentes">Fuentes: Research and Markets (2025) · The Pokémon Company (FY2024/25) · Kickstarter (2015)</p>
+  <div class="ip">© Propiedad intelectual de Diego Antonio Rosario Palomino — no compartir sin su permiso explícito.</div>
+  <div class="num">6 / 10</div>
+</section>
+
+<!-- 7. MODELO DE NEGOCIO -->
+<section class="slide">
+  <div class="marca">Popular Demand Studios</div>
+  <h2>Modelo de negocio</h2>
+  <ul>
+    <li>Venta del <span class="amarillo">juego base</span> + expansiones de contenido fijo (modelo ECG).</li>
+    <li>La versión digital como <span class="amarillo">canal de adopción</span>: la IA enseña y convierte jugadores nuevos en jugadores de por vida.</li>
+    <li>Canales nuevos: <span class="amarillo">dispensadoras de producto + prueba digital</span> — el jugador ve el juego en una máquina dispensadora, lo prueba en la web/app con el teacher AI, y vuelve a comprarlo físico. Más simple que vender sobres de TCG (contacto existente con operadores de dispensadoras).</li>
+    <li>Expansión del universo: cómic, merchandising y contenido transmedia.</li>
+    <li>Crecimiento por fases: tiendas y ferias gamer → <span class="amarillo">crowdfunding</span> (Kickstarter) → plataformas digitales globales.</li>
+  </ul>
+  <div class="ip">© Propiedad intelectual de Diego Antonio Rosario Palomino — no compartir sin su permiso explícito.</div>
+  <div class="num">7 / 10</div>
+</section>
+
+<!-- 8. TRACCIÓN -->
+<section class="slide">
+  <div class="marca">Popular Demand Studios</div>
+  <h2>Tracción</h2>
+  <div class="stats-fila">
+    <div class="stat"><div class="cifra">95</div><div class="etq">cartas únicas diseñadas<br>(set base, 4 packs print &amp; play)</div></div>
+    <div class="stat"><div class="cifra">41</div><div class="etq">pruebas automatizadas del motor<br>de reglas pasando (Idris 2)</div></div>
+    <div class="stat"><div class="cifra">2</div><div class="etq">versiones del juego:<br>física validada + digital en desarrollo</div></div>
+  </div>
+  <ul style="margin-top:30px;">
+    <li>Playtests físicos realizados; prototipo en fase de prueba avanzada.</li>
+    <li>Distribución: una <span class="amarillo">tienda en Australia</span> interesada en el producto.</li>
+    <li>Comunidad en formación: Instagram <span class="amarillo">@cute_n_creepy_critters</span>.</li>
+  </ul>
+  <div class="ip">© Propiedad intelectual de Diego Antonio Rosario Palomino — no compartir sin su permiso explícito.</div>
+  <div class="num">8 / 10</div>
+</section>
+
+<!-- 9. EQUIPO -->
+<section class="slide">
+  <div class="marca">Popular Demand Studios</div>
+  <h2>Equipo</h2>
+  <ul class="equipo">
+    <li><span class="amarillo">Diego Rosario</span> — fundador UTEC (Ciencia de la Computación), líder técnico: motor del juego (Idris 2), versión digital y simulador. Google Summer of Code 2025 con Haskell.org (compilador GHC); fundó el Club de Software Libre de UTEC.</li>
+    <li><span class="amarillo">Jacob</span> — cofundador: diseño del juego y dirección de arte.</li>
+    <li><span class="amarillo">Adrian Sandoval</span> — Ciencia de la Computación, UTEC: desarrollo web, pipelines de datos y visualización.</li>
+    <li><span class="amarillo">Alana Lajara</span> — Economía, UNHEVAL: análisis financiero y evaluación de proyectos; experiencia en Qori (semifinalista de Emprendedores Amazónicos, UTEC + BID Lab).</li>
+  </ul>
+  <div class="ip">© Propiedad intelectual de Diego Antonio Rosario Palomino — no compartir sin su permiso explícito.</div>
+  <div class="num">9 / 10</div>
+</section>
+
+<!-- 10. ASK -->
+<section class="slide">
+  <div class="marca">Popular Demand Studios</div>
+  <h2>Qué buscamos en V1</h2>
+  <ul>
+    <li><span class="amarillo">Validar</span> el modelo ECG físico + digital con mentoría y comunidad de founders.</li>
+    <li>Lanzar la versión digital con sus <span class="amarillo">primeros usuarios</span>.</li>
+    <li>Grant de <span class="amarillo">S/ 3,000</span> para acelerar el desarrollo.</li>
+    <li>Créditos de cloud (por selección) para el <span class="amarillo">simulador</span> y, más adelante, el entrenamiento del oponente de IA.</li>
+  </ul>
+  <div class="cartas-fila" style="margin-top:26px;">
+    <img class="carta-chica" src="assets/storybook_forrest.jpg" alt="Storybook Forrest">
+  </div>
+  <div class="ip">© Propiedad intelectual de Diego Antonio Rosario Palomino — no compartir sin su permiso explícito.</div>
+  <div class="num">10 / 10</div>
+</section>
+
+</body>
+</html>
